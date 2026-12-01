@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Скачать код
-        run: git clone https://x-access-token:${{ secrets.GITHUB_TOKEN }}@://github.com .
+        run: git clone https://github.com .
 
       - name: Проверить, что index.html существует
         run: test -f index.html
