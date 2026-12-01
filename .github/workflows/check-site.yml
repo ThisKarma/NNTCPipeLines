@@ -12,9 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Скачать код
-        run: |
-          REPO="ThisKarma/NNTC-PipeLines"
-          git clone "https://github.com" .
+        uses: actions/checkout@v4
 
       - name: Проверить, что index.html существует
         run: test -f index.html
