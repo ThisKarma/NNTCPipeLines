@@ -12,13 +12,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Скачать код
+        run: git clone https://github.com{{ github.repository }}.git .
         uses: actions/checkout@v4
 
       - name: Проверить, что index.html существует
         run: test -f index.html
 
       - name: Запустить сайт и проверить ответ
-        run: |
+        run: |ы
           python3 -m http.server 8000 &
           sleep 2
           CODE=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8000/)
