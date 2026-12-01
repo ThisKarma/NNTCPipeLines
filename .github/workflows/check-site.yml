@@ -19,7 +19,7 @@ jobs:
         run: test -f index.html
 
       - name: Запустить сайт и проверить ответ
-        run: |ы
+        run: |
           python3 -m http.server 8000 &
           sleep 2
           CODE=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8000/)
