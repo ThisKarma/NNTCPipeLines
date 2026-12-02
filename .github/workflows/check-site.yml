@@ -1,4 +1,3 @@
-
 name: Проверка сайта
 
 on:
@@ -17,10 +16,7 @@ jobs:
 
     steps:
       - name: Скачать код
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-          fetch-depth: 1
+        uses: actions/checkout@v6.0.3
 
       - name: Проверить, что index.html существует
         run: test -f index.html
